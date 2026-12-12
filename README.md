@@ -146,7 +146,7 @@ Deliberate technical debt, documented rather than hidden:
 - Android Studio Hedgehog or later
 - Android SDK 26+
 - Firebase project configured
-- A running API: the deployed one at `https://castrodev-api-ypjfqugura-ew.a.run.app`, or your own instance. The base URL is set in `ApiConfig.kt`
+- A running API: the deployed one at `https://castrodev-api-440067364782.europe-west1.run.app`, or your own instance. The base URL is set in `ApiConfig.kt`
 
 ### Installation
 
@@ -275,7 +275,7 @@ Deuda técnica asumida a propósito, documentada en lugar de ocultada:
 - Android Studio Hedgehog o posterior
 - Android SDK 26+
 - Proyecto Firebase configurado
-- Una API en funcionamiento: la desplegada en `https://castrodev-api-ypjfqugura-ew.a.run.app`, o tu propia instancia. La URL base está en `ApiConfig.kt`
+- Una API en funcionamiento: la desplegada en `https://castrodev-api-440067364782.europe-west1.run.app`, o tu propia instancia. La URL base está en `ApiConfig.kt`
 
 ### Pasos
 
